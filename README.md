@@ -1,0 +1,2 @@
+# gitexamm
+my exam day
